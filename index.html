@@ -6,18 +6,18 @@
   <title>Jefferson Silva | Desenvolvedor Full-Stack</title>
   <meta name="description" content="Portfólio de Jefferson Silva — desenvolvedor full-stack com foco em TypeScript, Angular, Node.js e soluções com IA. Veja projetos, stack e formação." />
   <meta name="author" content="Jefferson Silva" />
-  <meta name="theme-color" content="#ff6600" />
+  <meta name="theme-color" content="#f4e1df" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Jefferson Silva | Desenvolvedor Full-Stack" />
   <meta property="og:description" content="Desenvolvedor full-stack com foco em TypeScript, Angular, Node.js e soluções com IA." />
-  <meta property="og:image" content="Perfil.jpg" />
+  <meta property="og:image" content="https://devjeff7.github.io/portfolio/Perfil.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23ff6600'/%3E%3Ctext x='50' y='68' font-size='62' font-family='Inter,sans-serif' font-weight='700' text-anchor='middle' fill='%23111'%3EJ%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23f1c5b4'/%3E%3Ctext x='50' y='68' font-size='62' font-family='Inter,sans-serif' font-weight='700' text-anchor='middle' fill='%23111'%3EJ%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Structured data: Person -->
   <script type="application/ld+json">
@@ -26,10 +26,10 @@
     "@type": "Person",
     "name": "Jefferson Silva",
     "jobTitle": "Desenvolvedor Full-Stack",
-    "url": "https://github.com/Jefinhozit0",
-    "email": "mailto:ti@tntfit.com.br",
+    "url": "https://devjeff7.github.io/portfolio/",
+    "email": "mailto:jefinhozit00@gmail.com",
     "sameAs": [
-      "https://github.com/Jefinhozit0",
+      "https://github.com/devJeff7",
       "https://linkedin.com/in/jefferson7-dev"
     ],
     "alumniOf": [
@@ -41,1222 +41,431 @@
   </script>
 
   <script>
-    // Aplica tema e idioma o quanto antes para evitar flash
-    (function () {
+    (() => {
+      const root = document.documentElement;
+      root.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       try {
         const savedTheme = localStorage.getItem('theme');
-        const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-        document.documentElement.setAttribute('data-theme', savedTheme || (prefersLight ? 'light' : 'dark'));
-
-        const savedLang = localStorage.getItem('lang');
-        const browserLang = (navigator.language || 'pt').toLowerCase().startsWith('en') ? 'en' : 'pt';
-        document.documentElement.setAttribute('lang', savedLang || browserLang);
-      } catch (e) {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        document.documentElement.setAttribute('lang', 'pt-br');
-      }
+        if (savedTheme === 'light' || savedTheme === 'dark') root.dataset.theme = savedTheme;
+        root.lang = localStorage.getItem('lang') === 'en' ? 'en' : 'pt-br';
+      } catch {}
     })();
   </script>
-
-  <style>
-    :root {
-      --bg: #0d0d0f;
-      --text: #f1f1f1;
-      --text-muted: #c5c5c5;
-      --text-faded: #888;
-      --nav-bg: rgba(13, 13, 15, 0.75);
-      --nav-text: #ccc;
-      --nav-border: rgba(255, 102, 0, 0.15);
-      --card-bg: #16161a;
-      --card-border: #222;
-      --card-border-hover: #ff8533;
-      --chip-bg: #1a1a1d;
-      --tag-bg: #0d0d0f;
-      --tag-border: #2a2a2e;
-      --tag-text: #aaa;
-      --footer-bg: #050505;
-      --footer-text: #666;
-      --footer-border: #1a1a1a;
-      --accent: #ff6600;
-      --accent-soft: #ff8533;
-      --btn-primary-bg: #111;
-      --btn-primary-text: #fff;
-      --btn-outline-color: #fff;
-      --shadow-card: rgba(255, 102, 0, 0.15);
-      --shadow-pic: rgba(255, 102, 0, 0.25);
-      --grid-line: rgba(255, 255, 255, 0.05);
-      --timeline-line: #2a2a2e;
-    }
-
-    [data-theme="light"] {
-      --bg: #f7f7f5;
-      --text: #1a1a1a;
-      --text-muted: #3a3a3a;
-      --text-faded: #6a6a6a;
-      --nav-bg: rgba(247, 247, 245, 0.85);
-      --nav-text: #444;
-      --nav-border: rgba(255, 102, 0, 0.3);
-      --card-bg: #ffffff;
-      --card-border: #e5e5e0;
-      --card-border-hover: #ff6600;
-      --chip-bg: #ffffff;
-      --tag-bg: #f0f0ec;
-      --tag-border: #d8d8d2;
-      --tag-text: #555;
-      --footer-bg: #ececea;
-      --footer-text: #555;
-      --footer-border: #d8d8d2;
-      --btn-primary-bg: #111;
-      --btn-primary-text: #fff;
-      --btn-outline-color: #fff;
-      --shadow-card: rgba(0, 0, 0, 0.1);
-      --shadow-pic: rgba(255, 102, 0, 0.35);
-      --grid-line: rgba(255, 255, 255, 0.18);
-      --timeline-line: #d8d8d2;
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Inter', sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      transition: background-color 0.3s ease, color 0.3s ease;
-    }
-
-    /* Skip link (a11y) */
-    .skip-link {
-      position: absolute;
-      top: -40px;
-      left: 8px;
-      background: #111;
-      color: #ff6600;
-      padding: 8px 14px;
-      border-radius: 4px;
-      z-index: 1000;
-      transition: top 0.2s ease;
-      font-weight: 600;
-    }
-    .skip-link:focus { top: 8px; text-decoration: none; }
-
-    /* Scroll progress bar */
-    .scroll-progress {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 3px;
-      width: 0%;
-      background: linear-gradient(90deg, #ff6600, #ff8533, #ff6600);
-      background-size: 200% 100%;
-      animation: shimmer 3s linear infinite;
-      z-index: 100;
-      transition: width 0.1s linear;
-    }
-    @keyframes shimmer {
-      0% { background-position: 0% 0; }
-      100% { background-position: 200% 0; }
-    }
-
-    /* Nav fixo */
-    nav.topbar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      backdrop-filter: blur(10px);
-      background: var(--nav-bg);
-      border-bottom: 1px solid var(--nav-border);
-      padding: 14px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      transition: background-color 0.3s ease, border-color 0.3s ease;
-    }
-    nav.topbar .brand { font-weight: 700; color: var(--accent); }
-    nav.topbar .right { display: flex; align-items: center; gap: 14px; }
-    nav.topbar ul { display: flex; gap: 22px; list-style: none; }
-    nav.topbar ul a { color: var(--nav-text); font-size: 0.95rem; transition: color 0.2s ease; }
-    nav.topbar ul a:hover { color: var(--accent); text-decoration: none; }
-
-    .icon-btn {
-      background: transparent;
-      border: 1px solid var(--nav-border);
-      color: var(--nav-text);
-      height: 36px;
-      min-width: 36px;
-      padding: 0 10px;
-      border-radius: 8px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
-      font-family: inherit;
-      font-weight: 600;
-      font-size: 0.85rem;
-    }
-    .icon-btn:hover { color: var(--accent); border-color: var(--accent); }
-    .theme-toggle:hover { transform: rotate(15deg); }
-    .theme-toggle svg { width: 18px; height: 18px; }
-    .theme-toggle .icon-sun { display: none; }
-    .theme-toggle .icon-moon { display: block; }
-    [data-theme="light"] .theme-toggle .icon-sun { display: block; }
-    [data-theme="light"] .theme-toggle .icon-moon { display: none; }
-
-    @media (max-width: 720px) {
-      nav.topbar ul { gap: 12px; }
-      nav.topbar ul a { font-size: 0.85rem; }
-      nav.topbar .right { gap: 8px; }
-    }
-    @media (max-width: 480px) {
-      nav.topbar ul li:nth-child(n+3) { display: none; }
-    }
-
-    /* Header com gradiente sutil (sempre laranja) */
-    header {
-      background:
-        radial-gradient(circle at 20% 30%, rgba(255, 140, 50, 0.25), transparent 50%),
-        radial-gradient(circle at 80% 70%, rgba(255, 102, 0, 0.35), transparent 55%),
-        linear-gradient(135deg, #ff6600 0%, #c44500 100%);
-      padding: 90px 20px 80px;
-      text-align: center;
-      min-height: 320px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      position: relative;
-      overflow: hidden;
-      color: #fff;
-    }
-    header .grid-bg {
-      position: absolute;
-      inset: -20% 0;
-      background-image:
-        linear-gradient(var(--grid-line) 1px, transparent 1px),
-        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-      background-size: 40px 40px;
-      pointer-events: none;
-      mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
-      transform: translateY(var(--parallax-y, 0));
-      transition: transform 0.05s linear;
-    }
-    header h1 {
-      font-size: 3.2rem;
-      font-weight: 800;
-      letter-spacing: -1px;
-      position: relative;
-      background: linear-gradient(90deg, #fff 0%, #fff5ec 30%, #ffd9b3 50%, #fff5ec 70%, #fff 100%);
-      background-size: 200% auto;
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: shineText 5s linear infinite;
-    }
-    @keyframes shineText {
-      0% { background-position: 0% center; }
-      100% { background-position: 200% center; }
-    }
-    header p { font-size: 1.25rem; margin-top: 12px; position: relative; min-height: 1.5em; }
-    .header-cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; position: relative; }
-    .btn {
-      padding: 12px 22px;
-      border-radius: 6px;
-      font-weight: 600;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .btn-primary {
-      background: var(--btn-primary-bg);
-      color: var(--btn-primary-text);
-      border: 2px solid var(--btn-primary-bg);
-    }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.4); text-decoration: none; }
-    .btn-outline {
-      background: transparent;
-      color: var(--btn-outline-color);
-      border: 2px solid var(--btn-outline-color);
-    }
-    .btn-outline:hover { background: #fff; color: var(--accent); text-decoration: none; }
-
-    section {
-      padding: 70px 20px;
-      max-width: 960px;
-      margin: auto;
-    }
-
-    h2 {
-      font-size: 2rem;
-      margin-bottom: 28px;
-      color: var(--accent);
-      letter-spacing: -0.3px;
-    }
-    h2::after {
-      content: '';
-      display: block;
-      width: 50px;
-      height: 3px;
-      background: var(--accent);
-      margin-top: 8px;
-      border-radius: 2px;
-    }
-
-    .about-me-container {
-      display: flex;
-      align-items: center;
-      gap: 36px;
-    }
-    .profile-pic {
-      width: 170px;
-      height: 170px;
-      border-radius: 50%;
-      border: 3px solid var(--accent);
-      object-fit: cover;
-      box-shadow: 0 8px 30px var(--shadow-pic);
-    }
-    .about-me-text { flex: 1; }
-    .about-me-text p + p { margin-top: 12px; }
-    @media (max-width: 768px) {
-      .about-me-container { flex-direction: column; text-align: center; }
-      header h1 { font-size: 2.3rem; }
-    }
-
-    /* Skills */
-    ul.skills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      list-style: none;
-    }
-    ul.skills li {
-      background: var(--chip-bg);
-      border: 1px solid rgba(255, 102, 0, 0.4);
-      padding: 8px 14px;
-      border-radius: 6px;
-      font-size: 0.95rem;
-      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-    }
-    ul.skills li:hover {
-      transform: translateY(-3px);
-      background-color: var(--accent);
-      border-color: var(--accent);
-      color: #111;
-    }
-
-    /* Stats GitHub */
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 14px;
-      margin-bottom: 24px;
-    }
-    .stat-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      padding: 18px;
-      border-radius: 10px;
-      text-align: center;
-    }
-    .stat-card .value {
-      font-size: 1.8rem;
-      font-weight: 700;
-      color: var(--accent);
-      line-height: 1.1;
-    }
-    .stat-card .label {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      color: var(--text-faded);
-      letter-spacing: 0.5px;
-      margin-top: 6px;
-    }
-    .lang-bar {
-      display: flex;
-      height: 10px;
-      border-radius: 5px;
-      overflow: hidden;
-      background: var(--tag-bg);
-      margin-bottom: 12px;
-      border: 1px solid var(--card-border);
-    }
-    .lang-bar span { display: block; height: 100%; }
-    .lang-legend {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-    }
-    .lang-legend span {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .lang-legend i {
-      width: 10px;
-      height: 10px;
-      border-radius: 2px;
-      font-style: normal;
-    }
-
-    /* Filtros */
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 24px;
-    }
-    .filter-btn {
-      background: var(--chip-bg);
-      border: 1px solid var(--card-border);
-      color: var(--text);
-      padding: 6px 14px;
-      border-radius: 20px;
-      font-size: 0.85rem;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      font-family: inherit;
-    }
-    .filter-btn:hover { border-color: var(--accent); color: var(--accent); }
-    .filter-btn.active {
-      background: var(--accent);
-      color: #111;
-      border-color: var(--accent);
-      font-weight: 600;
-    }
-
-    /* Projetos em grid */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-    }
-    .project {
-      background: var(--card-bg);
-      padding: 22px;
-      border-radius: 10px;
-      border: 1px solid var(--card-border);
-      border-left: 4px solid var(--accent);
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background-color 0.3s ease, opacity 0.3s ease;
-      display: flex;
-      flex-direction: column;
-    }
-    .project:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 10px 30px var(--shadow-card);
-      border-color: var(--card-border-hover);
-      border-left-color: var(--accent);
-    }
-    .project.hidden { display: none; }
-    .project h3 {
-      font-size: 1.15rem;
-      margin-bottom: 10px;
-      color: var(--text);
-    }
-    .project .badge {
-      display: inline-block;
-      font-size: 0.7rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      padding: 3px 8px;
-      border-radius: 4px;
-      background: rgba(255, 102, 0, 0.15);
-      color: var(--accent-soft);
-      margin-bottom: 10px;
-      letter-spacing: 0.5px;
-    }
-    [data-theme="light"] .project .badge { color: #c44500; }
-    .project p {
-      flex: 1;
-      color: var(--text-muted);
-      font-size: 0.95rem;
-      margin-bottom: 14px;
-    }
-    .project .stack {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 14px;
-    }
-    .project .stack span {
-      font-size: 0.75rem;
-      padding: 3px 8px;
-      background: var(--tag-bg);
-      border: 1px solid var(--tag-border);
-      border-radius: 4px;
-      color: var(--tag-text);
-    }
-    .project .private {
-      font-size: 0.85rem;
-      color: var(--text-faded);
-      font-style: italic;
-    }
-
-    /* Timeline (Experiência + Formação) */
-    .timeline {
-      position: relative;
-      padding-left: 28px;
-      border-left: 2px solid var(--timeline-line);
-    }
-    .timeline-item { position: relative; padding-bottom: 26px; }
-    .timeline-item:last-child { padding-bottom: 0; }
-    .timeline-item::before {
-      content: '';
-      position: absolute;
-      left: -34px;
-      top: 5px;
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 0 4px var(--bg);
-    }
-    .timeline-item h3 {
-      font-size: 1.05rem;
-      margin-bottom: 4px;
-      color: var(--text);
-    }
-    .timeline-item .period {
-      display: block;
-      font-size: 0.85rem;
-      color: var(--text-faded);
-      margin-bottom: 6px;
-    }
-    .timeline-item p { color: var(--text-muted); font-size: 0.95rem; }
-    .timeline-item ul.bullets {
-      list-style: disc;
-      padding-left: 18px;
-      margin-top: 8px;
-      color: var(--text-muted);
-      font-size: 0.95rem;
-    }
-    .timeline-item ul.bullets li { margin-bottom: 4px; }
-
-    /* Contato */
-    .contact-list {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px;
-      list-style: none;
-    }
-    .contact-list li {
-      background: var(--card-bg);
-      padding: 16px 18px;
-      border-radius: 8px;
-      border: 1px solid var(--card-border);
-      transition: border-color 0.2s ease, background-color 0.3s ease, transform 0.2s ease;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-    .contact-list li:hover {
-      border-color: var(--accent);
-      transform: translateY(-2px);
-    }
-    .contact-icon {
-      flex: 0 0 auto;
-      width: 40px;
-      height: 40px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(255, 102, 0, 0.12);
-      color: var(--accent);
-      border-radius: 8px;
-      transition: background-color 0.2s ease, color 0.2s ease;
-    }
-    .contact-list li:hover .contact-icon {
-      background: var(--accent);
-      color: #111;
-    }
-    .contact-icon svg { width: 20px; height: 20px; }
-    .contact-info { flex: 1; min-width: 0; }
-    .contact-list .label {
-      display: block;
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      color: var(--text-faded);
-      margin-bottom: 4px;
-      letter-spacing: 0.5px;
-    }
-    .contact-list a { color: var(--text); word-break: break-all; }
-    .contact-list a:hover { color: var(--accent); }
-
-    .fade-in-section {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-    }
-    .fade-in-section.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    #typing-subtitle::after {
-      content: '|';
-      animation: blink 0.7s infinite;
-      color: #fff;
-      margin-left: 2px;
-    }
-    @keyframes blink { 50% { opacity: 0; } }
-
-    footer {
-      text-align: center;
-      padding: 26px 20px;
-      background-color: var(--footer-bg);
-      color: var(--footer-text);
-      font-size: 0.9rem;
-      border-top: 1px solid var(--footer-border);
-      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
-    /* Spotlight que segue o cursor */
-    .cursor-glow {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 1;
-      background: radial-gradient(
-        600px circle at var(--mx, 50%) var(--my, 50%),
-        rgba(255, 102, 0, 0.18),
-        transparent 45%
-      );
-      mix-blend-mode: screen;
-      transition: opacity 0.3s ease;
-    }
-    [data-theme="light"] .cursor-glow {
-      mix-blend-mode: multiply;
-      background: radial-gradient(
-        600px circle at var(--mx, 50%) var(--my, 50%),
-        rgba(255, 102, 0, 0.22),
-        transparent 45%
-      );
-    }
-    .cursor-dots {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 1;
-      background-image: radial-gradient(circle, rgba(255, 102, 0, 0.35) 1px, transparent 1.5px);
-      background-size: 28px 28px;
-      -webkit-mask-image: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), black 0%, transparent 70%);
-      mask-image: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), black 0%, transparent 70%);
-    }
-    /* Em mobile o efeito continua, mas controlado pelo giroscópio */
-    @media (hover: none), (pointer: coarse) {
-      .cursor-dots {
-        /* Em mobile mantemos só o glow, sem os pontos (sem cursor visível) */
-        display: none;
-      }
-    }
-
-    /* Botão de permissão de giroscópio (só aparece no iOS) */
-    .tilt-cta {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      z-index: 60;
-      padding: 12px 18px;
-      border-radius: 24px;
-      background: var(--accent);
-      color: #111;
-      border: none;
-      font-weight: 600;
-      font-family: inherit;
-      font-size: 0.9rem;
-      cursor: pointer;
-      box-shadow: 0 6px 20px rgba(255, 102, 0, 0.45);
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      animation: pulse-tilt 2s ease-in-out infinite;
-    }
-    .tilt-cta:active { transform: scale(0.95); }
-    @keyframes pulse-tilt {
-      0%, 100% { box-shadow: 0 6px 20px rgba(255, 102, 0, 0.45); }
-      50% { box-shadow: 0 6px 30px rgba(255, 102, 0, 0.7); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-      }
-      .scroll-progress { animation: none; }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a href="#sobre" class="skip-link" data-i18n="skip">Pular para o conteúdo</a>
-
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <div class="cursor-dots" aria-hidden="true"></div>
-  <div class="cursor-glow" aria-hidden="true"></div>
-
-  <nav class="topbar">
-    <span class="brand">&lt;JS /&gt;</span>
-    <div class="right">
-      <ul>
-        <li><a href="#sobre" data-i18n="nav.about">Sobre</a></li>
-        <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
-        <li><a href="#projetos" data-i18n="nav.projects">Projetos</a></li>
+  <div class="scroll-indicator" aria-hidden="true"></div>
+  <span id="inicio"></span>
+  <a href="#experiencia" class="skip-link" data-i18n="skip">Pular para o conteúdo</a>
+  <nav class="topbar" aria-label="Menu principal" data-label="nav.label">
+    <div class="topbar-inner wrap">
+      <a class="brand" href="#inicio"><b aria-hidden="true">JS</b><span>Jefferson Silva</span></a>
+      <button type="button" class="icon-btn menu-toggle" aria-controls="main-navigation" aria-expanded="false" aria-label="Menu de navegação" data-label="nav.toggle" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <path class="menu-open-icon" d="M5 8h14M5 16h14"/>
+          <path class="menu-close-icon" d="m6 6 12 12M18 6 6 18"/>
+        </svg>
+      </button>
+      <ul class="topbar-links" id="main-navigation">
         <li><a href="#experiencia" data-i18n="nav.experience">Experiência</a></li>
+        <li><a href="#sobre" data-i18n="nav.about">Sobre</a></li>
+        <li><a href="#projetos" data-i18n="nav.projects">Projetos</a></li>
+        <li><a href="#cursos" data-i18n="nav.courses">Cursos</a></li>
         <li><a href="#contato" data-i18n="nav.contact">Contato</a></li>
       </ul>
-      <button id="lang-toggle" class="icon-btn" aria-label="Alternar idioma" title="Alternar idioma">
-        <span id="lang-label">EN</span>
-      </button>
-      <button id="theme-toggle" class="icon-btn theme-toggle" aria-label="Alternar tema claro/escuro" title="Alternar tema">
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-        </svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="4"></circle>
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
-        </svg>
-      </button>
+      <div class="topbar-controls">
+        <button id="lang-toggle" type="button" data-label="lang.label" class="icon-btn" aria-label="Alternar idioma" title="Alternar idioma">
+          <span id="lang-label">EN</span>
+        </button>
+        <button id="theme-toggle" type="button" data-label="theme.label" class="icon-btn theme-toggle" aria-label="Modo escuro" title="Ativar modo escuro">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+        </button>
+      </div>
     </div>
   </nav>
 
-  <header>
-    <div class="grid-bg"></div>
-    <h1>Jefferson Silva</h1>
-    <p><span id="typing-subtitle"></span></p>
-    <div class="header-cta">
-      <a href="#projetos" class="btn btn-primary" data-i18n="cta.projects">Ver projetos</a>
-      <a href="#contato" class="btn btn-outline" data-i18n="cta.contact">Entre em contato</a>
-      <a href="Curriculo_Jefferson-Silva.pdf" class="btn btn-outline" download data-i18n="cta.cv">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-          <polyline points="7 10 12 15 17 10"></polyline>
-          <line x1="12" y1="15" x2="12" y2="3"></line>
-        </svg>
-        <span>Baixar CV</span>
-      </a>
-    </div>
-  </header>
+  <div class="masthead">
+    <header class="hero wrap">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="dot"></span> <span data-i18n="hero.role">Desenvolvedor Full Stack</span></p>
+        <h1>Jefferson <em>Silva</em></h1>
+        <p class="hero-intro" data-i18n="hero.description">Crio produtos web que integram interfaces, APIs e dados. Fundador da Warden Labs.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#projetos"><span data-i18n="cta.projects">Ver projetos</span> <span aria-hidden="true">↘</span></a>
+          <a class="cv-link" href="Curriculo_Jefferson-Silva.pdf" download><span data-i18n="cta.cv">Baixar currículo</span> <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <div class="portrait-stage">
+          <img src="images/avatar-jefferson-frente.webp" alt="Avatar de Jefferson Silva" width="864" height="960" fetchpriority="high">
+          <svg class="portrait-art" viewBox="0 0 864 960" aria-hidden="true">
+            <defs>
+              <image id="portrait-source" href="images/avatar-jefferson-frente.webp" width="864" height="960"/>
+              <linearGradient id="portrait-body-blend" x2="0" y2="1">
+                <stop stop-color="white" stop-opacity="0"/>
+                <stop offset=".065" stop-color="white"/>
+              </linearGradient>
+              <linearGradient id="portrait-head-blend" x2="0" y2="1">
+                <stop offset=".94" stop-color="white"/>
+                <stop offset="1" stop-color="white" stop-opacity="0"/>
+              </linearGradient>
+              <mask id="portrait-body-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="864" height="960">
+                <rect y="435" width="864" height="525" fill="url(#portrait-body-blend)"/>
+              </mask>
+              <mask id="portrait-head-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="864" height="960">
+                <rect width="864" height="495" fill="url(#portrait-head-blend)"/>
+              </mask>
+              <radialGradient id="gaze-feather">
+                <stop offset=".4" stop-color="white"/>
+                <stop offset="1" stop-color="white" stop-opacity="0"/>
+              </radialGradient>
+              <mask id="gaze-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="864" height="960">
+                <ellipse cx="384" cy="267" rx="21" ry="9" fill="url(#gaze-feather)"/>
+                <ellipse cx="496" cy="265" rx="21" ry="9" fill="url(#gaze-feather)"/>
+              </mask>
+            </defs>
+            <use href="#portrait-source" mask="url(#portrait-body-mask)"/>
+            <g class="portrait-head">
+              <use href="#portrait-source" mask="url(#portrait-head-mask)"/>
+              <g class="portrait-eyes" mask="url(#gaze-mask)">
+                <use href="#portrait-source" class="portrait-gaze"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <figcaption>São Paulo, BR</figcaption>
+      </figure>
+    </header>
+  </div>
 
-  <section id="sobre" class="fade-in-section">
-    <h2 data-i18n="about.title">Sobre Mim</h2>
-    <div class="about-me-container">
-      <img src="Perfil.jpg" alt="Foto de perfil de Jefferson Silva" class="profile-pic" loading="lazy">
-      <div class="about-me-text">
-        <p data-i18n="about.p1">Sou desenvolvedor full-stack formado em Análise e Desenvolvimento de Sistemas pela FATEC Ipiranga, com base técnica também pela ETEC em Desenvolvimento de Sistemas. Trabalho construindo soluções web modernas com foco em TypeScript, Angular e Node.js.</p>
-        <p data-i18n="about.p2">Atualmente exploro a fundo o ecossistema de IA aplicada a produto — incluindo CRMs com motores de IA explicável e modelos de previsão de preços. Gosto de problemas reais que misturam frontend bem feito, backend robusto e dados.</p>
+  <main>
+    <div class="story-handoff" aria-hidden="true">
+      <div class="story-handoff-stage">
+        <span class="story-handoff-title" data-i18n="exp.title">Minha trajetória.</span>
+      </div>
+    </div>
+  <section id="experiencia" class="section wrap" tabindex="-1">
+    <div class="story-layout">
+      <div class="story-sidebar">
+        <p class="eyebrow" data-i18n="exp.label">Experiência profissional</p>
+        <h2 class="story-heading" data-i18n="exp.title">Minha trajetória.</h2>
+        <div class="story-preview" aria-hidden="true" data-company="warden">
+          <span class="story-preview-name">Warden Labs</span>
+        </div>
+        <nav class="story-nav" aria-label="Experiências por empresa" data-label="story.label">
+          <a href="#experiencia-warden">Warden Labs</a>
+          <a href="#experiencia-swot">Swot Hub</a>
+          <a href="#experiencia-calcgraf">Calcgraf</a>
+          <a href="#experiencia-minsait">Minsait</a>
+        </nav>
+      </div>
+      <div class="timeline story-steps">
+        <article class="timeline-item story-step" id="experiencia-warden" data-company="Warden Labs">
+          <h3 data-i18n="exp.warden.role">Fundador e Desenvolvedor Full Stack · Warden Labs</h3>
+          <p data-i18n="proj.warden">Portais para gestão de processos, documentos, atendimento e vendas, com permissões, notificações e geração de PDFs.</p>
+        </article>
+        <div class="timeline-item story-step" id="experiencia-swot" data-company="Swot Hub">
+          <h3 data-i18n="exp.swot.role">Desenvolvedor Júnior Full-Stack — Swot Hub</h3>
+          <span class="period" data-i18n="exp.swot.period">Abr 2026 – Ago 2026</span>
+          <ul class="bullets">
+            <li data-i18n="exp.swot.b1">Desenvolvimento do TNT Fit com TypeScript, Angular e React.</li>
+            <li data-i18n="exp.swot.b2">Desenvolvimento do back-end em Node.js.</li>
+            <li data-i18n="exp.swot.b3">Modelagem e manutenção do banco de dados em Supabase.</li>
+          </ul>
+        </div>
+        <div class="timeline-item story-step" id="experiencia-calcgraf" data-company="Calcgraf">
+          <h3 data-i18n="exp.calc.role">Analista de Suporte — Calcgraf</h3>
+          <span class="period" data-i18n="exp.calc.period">Abr 2025 – Out 2025</span>
+          <ul class="bullets">
+            <li data-i18n="exp.calc.b1">Suporte e correção de falhas em TOTVS Protheus/ADVPL.</li>
+            <li data-i18n="exp.calc.b2">Conferência de dados e documentação de patches via TCLOUD.</li>
+            <li data-i18n="exp.calc.b3">Manipulação, conferência e organização de bases de dados para garantir integridade da informação.</li>
+          </ul>
+        </div>
+        <div class="timeline-item story-step" id="experiencia-minsait" data-company="Minsait">
+          <h3 data-i18n="exp.minsait.role">Jovem Aprendiz – TI — Minsait</h3>
+          <span class="period" data-i18n="exp.minsait.period">Out 2024 – Abr 2025</span>
+          <ul class="bullets">
+            <li data-i18n="exp.minsait.b1">Suporte a sistemas internos e atendimento a chamados de usuários.</li>
+            <li data-i18n="exp.minsait.b2">Manipulação de dados e auxílio na documentação de processos e manuais.</li>
+            <li data-i18n="exp.minsait.b3">Atuação colaborativa em ambiente corporativo estruturado.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="skills" class="fade-in-section">
-    <h2 data-i18n="skills.title">Habilidades</h2>
+    <section id="sobre" class="section wrap">
+      <p class="eyebrow" data-i18n="nav.about">Sobre</p>
+      <div class="split">
+        <h2 data-i18n="about.title">Do código ao produto.</h2>
+        <div class="editorial-copy">
+          <p data-i18n="about.p1">Sou desenvolvedor full stack e fundador da Warden Labs. Desenvolvo portais para clientes, da interface ao banco de dados, com React, Next.js, Node.js, TypeScript e PostgreSQL.</p>
+          <p data-i18n="about.p2">Também tenho experiência com suporte a TOTVS Protheus e desenvolvo projetos com IA aplicada, como um CRM com recomendações explicáveis.</p>
+          <a class="text-link" href="https://github.com/devJeff7" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  <section id="projetos" class="section wrap">
+    <p class="eyebrow" data-i18n="nav.projects">Projetos</p>
+    <h2 data-i18n="projects.title">Projetos selecionados.</h2>
 
-    <div class="stats-grid">
-      <div class="stat-card"><div class="value">15+</div><div class="label" data-i18n="stats.repos">Repositórios</div></div>
-      <div class="stat-card"><div class="value">5+</div><div class="label" data-i18n="stats.langs">Linguagens</div></div>
-      <div class="stat-card"><div class="value">2021</div><div class="label" data-i18n="stats.active">Ativo desde</div></div>
-    </div>
-
-    <div class="lang-bar" aria-label="Distribuição de linguagens">
-      <span style="background:#3178c6; width:50%"></span>
-      <span style="background:#3572A5; width:22%"></span>
-      <span style="background:#f1e05a; width:14%"></span>
-      <span style="background:#e34c26; width:9%"></span>
-      <span style="background:#563d7c; width:5%"></span>
-    </div>
-    <div class="lang-legend">
-      <span><i style="background:#3178c6"></i>TypeScript 50%</span>
-      <span><i style="background:#3572A5"></i>Python 22%</span>
-      <span><i style="background:#f1e05a"></i>JavaScript 14%</span>
-      <span><i style="background:#e34c26"></i>HTML 9%</span>
-      <span><i style="background:#563d7c"></i>CSS 5%</span>
-    </div>
-
-    <ul class="skills" style="margin-top:24px;">
-      <li>TypeScript</li>
-      <li>JavaScript</li>
-      <li>Angular</li>
-      <li>Node.js</li>
-      <li>HTML5</li>
-      <li>CSS3</li>
-      <li>Python</li>
-      <li>PostgreSQL</li>
-      <li data-i18n="skills.api">APIs REST</li>
-      <li data-i18n="skills.ml">Machine Learning</li>
-      <li>Git &amp; GitHub</li>
-      <li>Bootstrap</li>
-    </ul>
-  </section>
-
-  <section id="projetos" class="fade-in-section">
-    <h2 data-i18n="projects.title">Projetos</h2>
-
-    <div class="filters" role="tablist" aria-label="Filtrar projetos por tecnologia">
-      <button class="filter-btn active" data-filter="all" data-i18n="filter.all">Todos</button>
-      <button class="filter-btn" data-filter="typescript">TypeScript</button>
-      <button class="filter-btn" data-filter="python">Python</button>
-      <button class="filter-btn" data-filter="angular">Angular</button>
-      <button class="filter-btn" data-filter="ia">IA / ML</button>
-      <button class="filter-btn" data-filter="frontend">Frontend</button>
+    <div class="filters" role="group" aria-label="Filtrar projetos por tecnologia" data-label="filter.label">
+      <button type="button" aria-pressed="true" class="filter-btn" data-filter="all" data-i18n="filter.all">Todos</button>
+      <button type="button" aria-pressed="false" class="filter-btn" data-filter="typescript">TypeScript</button>
+      <button type="button" aria-pressed="false" class="filter-btn" data-filter="python">Python</button>
+      <button type="button" aria-pressed="false" class="filter-btn" data-filter="angular">Angular</button>
+      <button type="button" aria-pressed="false" class="filter-btn" data-filter="ia">IA / ML</button>
+      <button type="button" aria-pressed="false" class="filter-btn" data-filter="frontend">Frontend</button>
     </div>
 
     <div class="projects-grid">
+      <article class="project project-case" data-tags="typescript,ia,python">
+        <figure class="case-preview">
+          <a href="images/capital-elite-recomendacoes.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem de Capital Elite (nova aba)" data-label="case.crm.image">
+            <img src="images/capital-elite-recomendacoes.webp" alt="Tela de recomendações do Capital Elite" width="1160" height="760" loading="lazy" decoding="async">
+          </a>
+          <figcaption data-i18n="case.crm.caption">Tela de recomendações com dados fictícios</figcaption>
+        </figure>
+        <span class="badge">MVP</span>
+        <h3>Capital Elite</h3>
+        <p data-i18n="case.crm.summary">CRM para assessores acompanharem leads e carteiras e revisarem sugestões de investimento com justificativa.</p>
+        <div class="stack"><span>Next.js</span><span>NestJS</span><span>FastAPI</span><span>PostgreSQL</span></div>
+        <details class="case-details">
+          <summary data-i18n="case.read">Ler estudo de caso</summary>
+          <dl>
+            <dt data-i18n="case.role">Minha contribuição</dt>
+            <dd data-i18n="case.crm.role">Desenvolvi o MVP com gestão de leads e carteiras, fluxo de revisão de recomendações, autenticação multifator e testes automatizados.</dd>
+            <dt data-i18n="case.decision">Decisão técnica</dt>
+            <dd data-i18n="case.crm.decision">Separei o motor de recomendação da API do CRM. A API valida o resultado e registra o contexto usado na sugestão para que o assessor possa revisar e a equipe possa auditar a decisão.</dd>
+          </dl>
+        </details>
+        <a class="case-source" href="https://github.com/devJeff7/crm-prototipo" target="_blank" rel="noopener noreferrer" data-i18n="proj.see">Ver no GitHub →</a>
+      </article>
+      <article class="project project-case" data-tags="typescript,frontend">
+        <figure class="case-preview">
+          <a href="images/warden-portal-painel.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem de N1 / Zentry (nova aba)" data-label="case.warden.image">
+            <img src="images/warden-portal-painel.webp" alt="Painel do Portal de Processos da Warden Labs" width="1114" height="784" loading="lazy" decoding="async">
+          </a>
+          <figcaption data-i18n="case.warden.caption">Demonstração do painel no site da Warden Labs</figcaption>
+        </figure>
+        <span class="badge">Warden Labs</span>
+        <h3>N1 / Zentry</h3>
+        <p data-i18n="case.warden.summary">Portal que reúne processos, documentos e atendimento ao cliente, com um painel interno para acompanhar a operação e as vendas.</p>
+        <div class="stack"><span>React</span><span>Express</span><span>tRPC</span><span>Supabase</span></div>
+        <details class="case-details">
+          <summary data-i18n="case.read">Ler estudo de caso</summary>
+          <dl>
+            <dt data-i18n="case.role">Minha contribuição</dt>
+            <dd data-i18n="case.warden.role">Desenvolvi o portal na Warden Labs, incluindo autenticação, permissões, notificações e geração de PDFs.</dd>
+            <dt data-i18n="case.decision">Decisão técnica</dt>
+            <dd data-i18n="case.warden.decision">Separei a área da equipe da área do cliente. O portal do cliente reúne status, documentos e mensagens do próprio processo, enquanto a equipe gerencia a operação em um painel interno.</dd>
+          </dl>
+        </details>
+        <a class="case-source" href="https://github.com/devJeff7/WardenLabs" target="_blank" rel="noopener noreferrer" data-i18n="proj.see">Ver no GitHub →</a>
+      </article>
 
-      <div class="project" data-tags="typescript,ia,python">
-        <span class="badge" data-i18n="badge.featured">Destaque</span>
-        <h3>CRM Wealth Management com IA</h3>
-        <p data-i18n="proj.crm">CRM para gestão de patrimônio com motor de IA explicável: recomendações e insights sobre clientes, com transparência sobre o raciocínio do modelo.</p>
-        <div class="stack"><span>TypeScript</span><span>IA</span><span>Python</span></div>
-        <a href="https://github.com/Jefinhozit0/crm-prototipo" target="_blank" rel="noopener noreferrer" data-i18n="proj.see">Ver no GitHub →</a>
-      </div>
-
-      <div class="project" data-tags="typescript,ia">
+      <article class="project" data-tags="typescript,ia">
+        <div class="project-cover" aria-hidden="true"><span>m²</span></div>
         <span class="badge" data-i18n="badge.ml">Machine Learning</span>
         <h3 data-i18n="proj.previsor.title">Previsor de Preços de Moradias</h3>
         <p data-i18n="proj.previsor">Aplicação que estima preços de imóveis a partir de características do imóvel, combinando modelo preditivo e interface web.</p>
         <div class="stack"><span>TypeScript</span><span>ML</span></div>
         <a href="https://github.com/Jefinhozit0/Previsor-de-Precos-de-Moradias" target="_blank" rel="noopener noreferrer" data-i18n="proj.see">Ver no GitHub →</a>
-      </div>
+      </article>
 
-      <div class="project" data-tags="typescript">
+      <article class="project" data-tags="typescript">
+        <div class="project-cover" aria-hidden="true"><span>API</span></div>
         <span class="badge" data-i18n="badge.backend">Backend</span>
         <h3 data-i18n="proj.monitor.title">Sistema de Monitoramento de APIs</h3>
         <p data-i18n="proj.monitor">Ferramenta para acompanhar a saúde de APIs externas: status, latência e disponibilidade, com dashboard e alertas.</p>
         <div class="stack"><span>TypeScript</span><span>Node.js</span></div>
         <a href="https://github.com/Jefinhozit0/Sistema-de-monitoramento-de-APIs" target="_blank" rel="noopener noreferrer" data-i18n="proj.see">Ver no GitHub →</a>
-      </div>
+      </article>
 
-      <div class="project" data-tags="angular">
+      <article class="project" data-tags="angular">
+        <div class="project-cover" aria-hidden="true"><span>SHOP</span></div>
         <span class="badge" data-i18n="badge.fullstack">Full-Stack</span>
         <h3 data-i18n="proj.loja.title">Loja Virtual Angular</h3>
         <p data-i18n="proj.loja">E-commerce com carrinho, login, banners e checkout. Front-end em Angular integrado a backend Node.js e PostgreSQL.</p>
         <div class="stack"><span>Angular</span><span>Node.js</span><span>PostgreSQL</span></div>
         <a href="https://github.com/Jefinhozit0/ArmazemAngular" target="_blank" rel="noopener noreferrer" data-i18n="proj.see">Ver no GitHub →</a>
-      </div>
+      </article>
 
-      <div class="project" data-tags="typescript,frontend">
+      <article class="project" data-tags="typescript,frontend">
+        <div class="project-cover" aria-hidden="true"><span>500</span></div>
         <span class="badge" data-i18n="badge.frontend">Frontend</span>
         <h3 data-i18n="proj.abarth.title">Landing Page Abarth</h3>
         <p data-i18n="proj.abarth">Landing page comercial inspirada na identidade visual da Abarth, com foco em performance e responsividade.</p>
         <div class="stack"><span>TypeScript</span><span>HTML</span><span>CSS</span></div>
-        <a href="https://abarth.netlify.app/" target="_blank" rel="noopener noreferrer" data-i18n="proj.see">Ver no Online →</a>
-      </div>
+        <a href="https://abarth.netlify.app/" target="_blank" rel="noopener noreferrer" data-i18n="proj.live">Visitar site ↗</a>
+      </article>
 
-      <div class="project" data-tags="python">
+      <article class="project" data-tags="python">
+        <div class="project-cover" aria-hidden="true"><span>KANBAN</span></div>
         <span class="badge" data-i18n="badge.tools">Produtividade</span>
         <h3>My Trello</h3>
         <p data-i18n="proj.trello">Quadro de tarefas estilo Kanban com drag-and-drop entre colunas, listas e cartões para organizar atividades.</p>
         <div class="stack"><span>Python</span><span>JavaScript</span><span>HTML</span></div>
         <a href="https://github.com/Jefinhozit0/My-Trello" target="_blank" rel="noopener noreferrer" data-i18n="proj.see">Ver no GitHub →</a>
-      </div>
+      </article>
 
-      <div class="project" data-tags="private">
+      <article class="project" data-tags="private">
+        <div class="project-cover" aria-hidden="true"><span>CRM</span></div>
         <span class="badge" data-i18n="badge.private">Privado</span>
         <h3 data-i18n="proj.clinica.title">CRM para Clínicas</h3>
         <p data-i18n="proj.clinica">Sistema em desenvolvimento para controle de consultas particulares com agendamento, histórico e cadastro de pacientes.</p>
         <div class="stack"><span data-i18n="proj.wip">Em desenvolvimento</span></div>
         <span class="private" data-i18n="proj.privateNote">Repositório privado</span>
-      </div>
+      </article>
 
     </div>
   </section>
 
-  <section id="experiencia" class="fade-in-section">
-    <h2 data-i18n="exp.title">Experiência Profissional</h2>
-    <div class="timeline">
-      <div class="timeline-item">
-        <h3 data-i18n="exp.swot.role">Desenvolvedor Júnior Full-Stack — Swot Hub</h3>
-        <span class="period" data-i18n="exp.swot.period">Atual</span>
-        <ul class="bullets">
-          <li data-i18n="exp.swot.b1">Desenvolvimento do front-end de produtos</li>
-          <li data-i18n="exp.swot.b2">Desenvolvimento da API e back-end.</li>
-          <li data-i18n="exp.swot.b3">Modelagem e manutenção do banco de dados em Supabase.</li>
-        </ul>
-      </div>
-      <div class="timeline-item">
-        <h3 data-i18n="exp.calc.role">Analista de Suporte — Calcgraf</h3>
-        <span class="period" data-i18n="exp.calc.period">Abr 2025 – Out 2025</span>
-        <ul class="bullets">
-          <li data-i18n="exp.calc.b1">Correção de falhas em sistemas e apoio na resolução de incidentes críticos.</li>
-          <li data-i18n="exp.calc.b2">Análise técnica de problemas e suporte especializado a usuários.</li>
-          <li data-i18n="exp.calc.b3">Manipulação, conferência e organização de bases de dados para garantir integridade da informação.</li>
-        </ul>
-      </div>
-      <div class="timeline-item">
-        <h3 data-i18n="exp.minsait.role">Jovem Aprendiz – TI — Minsait</h3>
-        <span class="period" data-i18n="exp.minsait.period">Out 2024 – Abr 2025</span>
-        <ul class="bullets">
-          <li data-i18n="exp.minsait.b1">Suporte a sistemas internos e atendimento a chamados de usuários.</li>
-          <li data-i18n="exp.minsait.b2">Manipulação de dados e auxílio na documentação de processos e manuais.</li>
-          <li data-i18n="exp.minsait.b3">Atuação colaborativa em ambiente corporativo estruturado.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="fade-in-section">
+  <section class="section wrap">
     <h2 data-i18n="edu.title">Formação Acadêmica</h2>
     <div class="timeline">
       <div class="timeline-item">
-        <h3>FATEC Ipiranga — Análise e Desenvolvimento de Sistemas</h3>
-        <span class="period" data-i18n="edu.fatec.period">dez 2023 – dez 2025 (concluído)</span>
+        <h3 data-i18n="edu.fatec.title">FATEC Ipiranga — Análise e Desenvolvimento de Sistemas</h3>
+        <span class="period" data-i18n="edu.fatec.period">2024 – 2025</span>
       </div>
       <div class="timeline-item">
         <h3 data-i18n="edu.etec.title">ETEC — Desenvolvimento de Sistemas</h3>
-        <span class="period">2021 – nov 2023 (concluído) </span>
+        <span class="period">2021 – 2023</span>
       </div>
     </div>
   </section>
 
-  <section id="contato" class="fade-in-section">
-    <h2 data-i18n="contact.title">Contato</h2>
-    <ul class="contact-list">
-      <li>
-        <span class="contact-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-            <polyline points="22,6 12,13 2,6"/>
-          </svg>
-        </span>
-        <div class="contact-info">
-          <span class="label">Email</span>
-          <a href="mailto:jefinhozit00@gmail.com">jefinhozit00@gmail.com</a>
-        </div>
-      </li>
-      <li>
-        <span class="contact-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="currentColor">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
-          </svg>
-        </span>
-        <div class="contact-info">
-          <span class="label">WhatsApp</span>
-          <a href="https://wa.me/5511954358162" target="_blank" rel="noopener noreferrer">+55 11 95435-8162</a>
-        </div>
-      </li>
-      <li>
-        <span class="contact-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="currentColor">
-            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-          </svg>
-        </span>
-        <div class="contact-info">
-          <span class="label">LinkedIn</span>
-          <a href="https://linkedin.com/in/jefferson7-dev" target="_blank" rel="noopener noreferrer">linkedin.com/in/jefferson7-dev</a>
-        </div>
-      </li>
-      <li>
-        <span class="contact-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 0C5.374 0 0 5.373 0 12 0 17.302 3.438 21.8 8.207 23.387c.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-          </svg>
-        </span>
-        <div class="contact-info">
-          <span class="label">GitHub</span>
-          <a href="https://github.com/Jefinhozit0" target="_blank" rel="noopener noreferrer">github.com/Jefinhozit0</a>
-        </div>
-      </li>
-    </ul>
-  </section>
-
-  <footer>
-    <p>&copy; 2026 Jefferson Silva.</span></p>
+    <section id="skills" class="section wrap">
+      <div class="split">
+        <h2 data-i18n="skills.title">Habilidades</h2>
+        <dl class="skill-list">
+          <div><dt>Front-end</dt><dd>TypeScript, JavaScript, React, Next.js, Angular, Tailwind CSS</dd></div>
+          <div><dt data-i18n="skills.backend">Back-end e dados</dt><dd>Node.js, Express, NestJS, Python, FastAPI, PostgreSQL, Supabase, Prisma</dd></div>
+          <div><dt data-i18n="skills.quality">Qualidade e ferramentas</dt><dd>Git, GitHub Actions, Jest, Vitest, Playwright, REST, webhooks</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section id="cursos" class="section wrap">
+      <p class="eyebrow" data-i18n="nav.courses">Cursos</p>
+      <h2 data-i18n="courses.title">Cursos e especializações</h2>
+      <ul class="course-grid">
+        <li class="course-card">
+          <div class="course-copy">
+            <p>DIO</p>
+            <h3>Java</h3>
+          </div>
+          <div class="course-badge" aria-hidden="true">
+            <div class="course-badge-float">
+              <div class="course-badge-disc">
+                <span class="course-badge-edge" style="--depth:-4px"></span>
+                <span class="course-badge-edge" style="--depth:-2px"></span>
+                <span class="course-badge-edge" style="--depth:0px"></span>
+                <span class="course-badge-edge" style="--depth:2px"></span>
+                <span class="course-badge-edge" style="--depth:4px"></span>
+                <img class="course-badge-face" src="images/curso-java.webp" alt="" width="720" height="480" loading="lazy" decoding="async">
+                <img class="course-badge-face course-badge-back" src="images/curso-java.webp" alt="" width="720" height="480" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="course-card">
+          <div class="course-copy">
+            <p>DIO</p>
+            <h3>SQL</h3>
+          </div>
+          <div class="course-badge" aria-hidden="true">
+            <div class="course-badge-float">
+              <div class="course-badge-disc">
+                <span class="course-badge-edge" style="--depth:-4px"></span>
+                <span class="course-badge-edge" style="--depth:-2px"></span>
+                <span class="course-badge-edge" style="--depth:0px"></span>
+                <span class="course-badge-edge" style="--depth:2px"></span>
+                <span class="course-badge-edge" style="--depth:4px"></span>
+                <img class="course-badge-face" src="images/curso-sql.webp" alt="" width="720" height="480" loading="lazy" decoding="async">
+                <img class="course-badge-face course-badge-back" src="images/curso-sql.webp" alt="" width="720" height="480" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="course-card">
+          <div class="course-copy">
+            <p>Italents</p>
+            <h3 data-i18n="courses.agile">Metodologias Ágeis</h3>
+          </div>
+          <div class="course-badge" aria-hidden="true">
+            <div class="course-badge-float">
+              <div class="course-badge-disc">
+                <span class="course-badge-edge" style="--depth:-4px"></span>
+                <span class="course-badge-edge" style="--depth:-2px"></span>
+                <span class="course-badge-edge" style="--depth:0px"></span>
+                <span class="course-badge-edge" style="--depth:2px"></span>
+                <span class="course-badge-edge" style="--depth:4px"></span>
+                <img class="course-badge-face" src="images/curso-agil.webp" alt="" width="720" height="480" loading="lazy" decoding="async">
+                <img class="course-badge-face course-badge-back" src="images/curso-agil.webp" alt="" width="720" height="480" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="course-card">
+          <div class="course-copy">
+            <p>DIO</p>
+            <h3>Python</h3>
+          </div>
+          <div class="course-badge" aria-hidden="true">
+            <div class="course-badge-float">
+              <div class="course-badge-disc">
+                <span class="course-badge-edge" style="--depth:-4px"></span>
+                <span class="course-badge-edge" style="--depth:-2px"></span>
+                <span class="course-badge-edge" style="--depth:0px"></span>
+                <span class="course-badge-edge" style="--depth:2px"></span>
+                <span class="course-badge-edge" style="--depth:4px"></span>
+                <img class="course-badge-face" src="images/curso-python.webp" alt="" width="720" height="480" loading="lazy" decoding="async">
+                <img class="course-badge-face course-badge-back" src="images/curso-python.webp" alt="" width="720" height="480" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="course-card">
+          <div class="course-copy">
+            <p>Prodevs</p>
+            <h3>Core Skills</h3>
+          </div>
+          <div class="course-badge" aria-hidden="true">
+            <div class="course-badge-float">
+              <div class="course-badge-disc">
+                <span class="course-badge-edge" style="--depth:-4px"></span>
+                <span class="course-badge-edge" style="--depth:-2px"></span>
+                <span class="course-badge-edge" style="--depth:0px"></span>
+                <span class="course-badge-edge" style="--depth:2px"></span>
+                <span class="course-badge-edge" style="--depth:4px"></span>
+                <img class="course-badge-face" src="images/curso-core-skills.webp" alt="" width="720" height="480" loading="lazy" decoding="async">
+                <img class="course-badge-face course-badge-back" src="images/curso-core-skills.webp" alt="" width="720" height="480" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer id="contato" class="contact">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="nav.contact">Contato</p>
+      <h2><a href="mailto:jefinhozit00@gmail.com"><span data-i18n="contact.title">Vamos conversar?</span> <span aria-hidden="true">↗</span></a></h2>
+      <div class="contact-links">
+        <a href="mailto:jefinhozit00@gmail.com">E-mail ↗</a>
+        <a href="https://wa.me/5511954358162" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+        <a href="https://linkedin.com/in/jefferson7-dev" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/devJeff7" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
   </footer>
-
-  <script>
-    // ============ i18n ============
-    const I18N = {
-      pt: {
-        'skip': 'Pular para o conteúdo',
-        'nav.about': 'Sobre', 'nav.skills': 'Skills', 'nav.projects': 'Projetos',
-        'nav.experience': 'Experiência', 'nav.contact': 'Contato',
-        'cta.projects': 'Ver projetos', 'cta.contact': 'Entre em contato', 'cta.cv': 'Baixar CV',
-        'about.title': 'Sobre Mim',
-        'about.p1': 'Sou desenvolvedor full-stack formado em Análise e Desenvolvimento de Sistemas pela FATEC Ipiranga, com base técnica também pela ETEC em Desenvolvimento de Sistemas. Trabalho construindo soluções web modernas com foco em TypeScript, Angular e Node.js.',
-        'about.p2': 'Atualmente exploro a fundo o ecossistema de IA aplicada a produto — incluindo CRMs com motores de IA explicável e modelos de previsão de preços. Gosto de problemas reais que misturam frontend bem feito, backend robusto e dados.',
-        'skills.title': 'Habilidades', 'skills.api': 'APIs REST', 'skills.ml': 'Machine Learning',
-        'stats.repos': 'Repositórios', 'stats.langs': 'Linguagens', 'stats.active': 'Ativo desde',
-        'projects.title': 'Projetos',
-        'filter.all': 'Todos',
-        'badge.featured': 'Destaque', 'badge.ml': 'Machine Learning', 'badge.backend': 'Backend',
-        'badge.fullstack': 'Full-Stack', 'badge.frontend': 'Frontend', 'badge.tools': 'Produtividade',
-        'badge.private': 'Privado',
-        'proj.crm': 'CRM para gestão de patrimônio com motor de IA explicável: recomendações e insights sobre clientes, com transparência sobre o raciocínio do modelo.',
-        'proj.previsor.title': 'Previsor de Preços de Moradias',
-        'proj.previsor': 'Aplicação que estima preços de imóveis a partir de características do imóvel, combinando modelo preditivo e interface web.',
-        'proj.monitor.title': 'Sistema de Monitoramento de APIs',
-        'proj.monitor': 'Ferramenta para acompanhar a saúde de APIs externas: status, latência e disponibilidade, com dashboard e alertas.',
-        'proj.loja.title': 'Loja Virtual Angular',
-        'proj.loja': 'E-commerce com carrinho, login, banners e checkout. Front-end em Angular integrado a backend Node.js e PostgreSQL.',
-        'proj.abarth.title': 'Landing Page Abarth',
-        'proj.abarth': 'Landing page comercial inspirada na identidade visual da Abarth, com foco em performance e responsividade.',
-        'proj.trello': 'Quadro de tarefas estilo Kanban com drag-and-drop entre colunas, listas e cartões para organizar atividades.',
-        'proj.clinica.title': 'CRM para Clínicas',
-        'proj.clinica': 'Sistema em desenvolvimento para controle de consultas particulares com agendamento, histórico e cadastro de pacientes.',
-        'proj.wip': 'Em desenvolvimento', 'proj.privateNote': 'Repositório privado', 'proj.see': 'Ver no GitHub →',
-        'exp.title': 'Experiência Profissional',
-        'exp.swot.role': 'Desenvolvedor Júnior Full-Stack — Swot Hub',
-        'exp.swot.period': 'Atual',
-        'exp.swot.b1': 'Desenvolvimento do front-end do produto TNT Fit.',
-        'exp.swot.b2': 'Desenvolvimento da API e back-end (crm-api).',
-        'exp.swot.b3': 'Modelagem e manutenção do banco de dados em Supabase.',
-        'exp.calc.role': 'Analista de Suporte — Calcgraf',
-        'exp.calc.period': 'Abr 2025 – Out 2025',
-        'exp.calc.b1': 'Correção de falhas em sistemas e apoio na resolução de incidentes críticos.',
-        'exp.calc.b2': 'Análise técnica de problemas e suporte especializado a usuários.',
-        'exp.calc.b3': 'Manipulação, conferência e organização de bases de dados para garantir integridade da informação.',
-        'exp.minsait.role': 'Jovem Aprendiz – TI — Minsait',
-        'exp.minsait.period': 'Out 2024 – Abr 2025',
-        'exp.minsait.b1': 'Suporte a sistemas internos e atendimento a chamados de usuários.',
-        'exp.minsait.b2': 'Manipulação de dados e auxílio na documentação de processos e manuais.',
-        'exp.minsait.b3': 'Atuação colaborativa em ambiente corporativo estruturado.',
-        'edu.title': 'Formação Acadêmica',
-        'edu.fatec.period': 'dez 2023 – dez 2025 (concluído)',
-        'edu.etec.title': 'ETEC — Desenvolvimento de Sistemas',
-        'contact.title': 'Contato',
-        'footer.made': 'Feito com HTML, CSS e JavaScript.',
-        'typing': ['Desenvolvedor Full-Stack', 'TypeScript | Angular | Node.js', 'Python | PostgreSQL | IA']
-      },
-      en: {
-        'skip': 'Skip to content',
-        'nav.about': 'About', 'nav.skills': 'Skills', 'nav.projects': 'Projects',
-        'nav.experience': 'Experience', 'nav.contact': 'Contact',
-        'cta.projects': 'View projects', 'cta.contact': 'Get in touch', 'cta.cv': 'Download CV',
-        'about.title': 'About Me',
-        'about.p1': 'I\'m a full-stack developer with a degree in Systems Analysis and Development from FATEC Ipiranga, plus technical training from ETEC. I build modern web solutions focused on TypeScript, Angular and Node.js.',
-        'about.p2': 'I\'m currently diving deep into AI applied to product — including CRMs with explainable AI engines and price prediction models. I enjoy real problems that mix great frontend, solid backend and data.',
-        'skills.title': 'Skills', 'skills.api': 'REST APIs', 'skills.ml': 'Machine Learning',
-        'stats.repos': 'Repositories', 'stats.langs': 'Languages', 'stats.active': 'Active since',
-        'projects.title': 'Projects',
-        'filter.all': 'All',
-        'badge.featured': 'Featured', 'badge.ml': 'Machine Learning', 'badge.backend': 'Backend',
-        'badge.fullstack': 'Full-Stack', 'badge.frontend': 'Frontend', 'badge.tools': 'Productivity',
-        'badge.private': 'Private',
-        'proj.crm': 'Wealth management CRM with an explainable AI engine: client recommendations and insights, with transparency over the model\'s reasoning.',
-        'proj.previsor.title': 'Housing Price Predictor',
-        'proj.previsor': 'App that estimates property prices from real-estate features, combining a predictive model with a web interface.',
-        'proj.monitor.title': 'API Monitoring System',
-        'proj.monitor': 'Tool to track the health of external APIs: status, latency and availability, with dashboard and alerts.',
-        'proj.loja.title': 'Angular E-commerce',
-        'proj.loja': 'E-commerce with cart, login, banners and checkout. Angular frontend integrated with Node.js backend and PostgreSQL.',
-        'proj.abarth.title': 'Abarth Landing Page',
-        'proj.abarth': 'Commercial landing page inspired by Abarth\'s visual identity, focused on performance and responsiveness.',
-        'proj.trello': 'Kanban-style task board with drag-and-drop between columns, lists and cards to organize activities.',
-        'proj.clinica.title': 'CRM for Clinics',
-        'proj.clinica': 'In-progress system to manage private medical appointments: scheduling, history and patient records.',
-        'proj.wip': 'In development', 'proj.privateNote': 'Private repository', 'proj.see': 'View on GitHub →',
-        'exp.title': 'Professional Experience',
-        'exp.swot.role': 'Junior Full-Stack Developer — Swot Hub',
-        'exp.swot.period': 'Current',
-        'exp.swot.b1': 'Frontend development for the TNT Fit product.',
-        'exp.swot.b2': 'API and backend development (crm-api).',
-        'exp.swot.b3': 'Database modeling and maintenance on Supabase.',
-        'exp.calc.role': 'Support Analyst — Calcgraf',
-        'exp.calc.period': 'Apr 2025 – Oct 2025',
-        'exp.calc.b1': 'Bug fixing in systems and support resolving critical incidents.',
-        'exp.calc.b2': 'Technical problem analysis and specialized user support.',
-        'exp.calc.b3': 'Handling, reviewing and organizing databases to ensure information integrity.',
-        'exp.minsait.role': 'IT Apprentice — Minsait',
-        'exp.minsait.period': 'Oct 2024 – Apr 2025',
-        'exp.minsait.b1': 'Internal systems support and handling user tickets.',
-        'exp.minsait.b2': 'Data handling and support documenting processes and manuals.',
-        'exp.minsait.b3': 'Collaborative work in a structured corporate environment.',
-        'edu.title': 'Education',
-        'edu.fatec.period': 'Dec 2023 – Dec 2025 (completed)',
-        'edu.etec.title': 'ETEC — Systems Development (Technical degree)',
-        'contact.title': 'Contact',
-        'footer.made': 'Built with HTML, CSS and JavaScript.',
-        'typing': ['Full-Stack Developer', 'TypeScript | Angular | Node.js', 'Python | PostgreSQL | AI']
-      }
-    };
-
-    function applyLang(lang) {
-      const dict = I18N[lang] || I18N.pt;
-      document.documentElement.setAttribute('lang', lang === 'en' ? 'en' : 'pt-br');
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (dict[key]) el.textContent = dict[key];
-      });
-      document.getElementById('lang-label').textContent = lang === 'pt' ? 'EN' : 'PT';
-      restartTyping(dict.typing);
-    }
-
-    const currentLang = () => document.documentElement.getAttribute('lang').startsWith('en') ? 'en' : 'pt';
-
-    document.getElementById('lang-toggle').addEventListener('click', () => {
-      const next = currentLang() === 'pt' ? 'en' : 'pt';
-      try { localStorage.setItem('lang', next); } catch (e) {}
-      applyLang(next);
-    });
-
-    // ============ Toggle de tema ============
-    document.getElementById('theme-toggle').addEventListener('click', () => {
-      const current = document.documentElement.getAttribute('data-theme');
-      const next = current === 'light' ? 'dark' : 'light';
-      document.documentElement.setAttribute('data-theme', next);
-      try { localStorage.setItem('theme', next); } catch (e) {}
-    });
-
-    // ============ Tilt do giroscópio (mobile) ============
-    (function () {
-      const isCoarse = window.matchMedia('(pointer: coarse)').matches || window.matchMedia('(hover: none)').matches;
-      if (!isCoarse || !('DeviceOrientationEvent' in window)) return;
-
-      const root = document.documentElement;
-      let targetX = window.innerWidth / 2;
-      let targetY = window.innerHeight / 2;
-      let curX = targetX, curY = targetY;
-      let rafActive = false;
-
-      function animate() {
-        curX += (targetX - curX) * 0.12;
-        curY += (targetY - curY) * 0.12;
-        root.style.setProperty('--mx', curX + 'px');
-        root.style.setProperty('--my', curY + 'px');
-        if (Math.abs(targetX - curX) > 0.5 || Math.abs(targetY - curY) > 0.5) {
-          requestAnimationFrame(animate);
-        } else {
-          rafActive = false;
-        }
-      }
-
-      function onOrientation(e) {
-        const gamma = e.gamma || 0;  // -90..90 (esquerda/direita)
-        const beta = e.beta || 0;    // -180..180 (frente/trás)
-        const g = Math.max(-25, Math.min(25, gamma));
-        const b = Math.max(20, Math.min(80, beta));
-        targetX = ((g + 25) / 50) * window.innerWidth;
-        targetY = ((b - 20) / 60) * window.innerHeight;
-        if (!rafActive) {
-          rafActive = true;
-          requestAnimationFrame(animate);
-        }
-      }
-
-      function start() {
-        window.addEventListener('deviceorientation', onOrientation, { passive: true });
-      }
-
-      // iOS 13+ exige permissão acionada por gesto do usuário
-      const needsPermission = typeof DeviceOrientationEvent.requestPermission === 'function';
-      if (needsPermission) {
-        const btn = document.createElement('button');
-        btn.className = 'tilt-cta';
-        btn.setAttribute('aria-label', 'Ativar efeito de inclinação');
-        btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 L19 9 L12 16 L5 9 Z"></path><path d="M12 16 v6"></path></svg><span>Ativar movimento</span>';
-        btn.addEventListener('click', async () => {
-          try {
-            const perm = await DeviceOrientationEvent.requestPermission();
-            if (perm === 'granted') start();
-          } catch (e) {}
-          btn.remove();
-        });
-        document.body.appendChild(btn);
-      } else {
-        start();
-      }
-    })();
-
-    // ============ Spotlight + parallax do grid ============
-    (function () {
-      const root = document.documentElement;
-      const gridBg = document.querySelector('.grid-bg');
-      let mx = window.innerWidth / 2, my = window.innerHeight / 2;
-      let rafId = null;
-      const update = () => {
-        root.style.setProperty('--mx', mx + 'px');
-        root.style.setProperty('--my', my + 'px');
-        rafId = null;
-      };
-      window.addEventListener('mousemove', (e) => {
-        mx = e.clientX; my = e.clientY;
-        if (rafId === null) rafId = requestAnimationFrame(update);
-      }, { passive: true });
-
-      // Parallax do grid header (no scroll)
-      let scrollRaf = null;
-      window.addEventListener('scroll', () => {
-        if (scrollRaf !== null || !gridBg) return;
-        scrollRaf = requestAnimationFrame(() => {
-          const y = Math.min(window.scrollY * 0.3, 120);
-          gridBg.style.setProperty('--parallax-y', y + 'px');
-          scrollRaf = null;
-        });
-      }, { passive: true });
-    })();
-
-    // ============ Scroll progress ============
-    const progressBar = document.querySelector('.scroll-progress');
-    window.addEventListener('scroll', () => {
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
-      progressBar.style.width = pct + '%';
-    }, { passive: true });
-
-    // ============ Efeito de digitação ============
-    const subtitleElement = document.getElementById('typing-subtitle');
-    let titles = I18N.pt.typing;
-    let titleIndex = 0, charIndex = 0, typingTimeout = null;
-
-    function restartTyping(newTitles) {
-      titles = newTitles;
-      titleIndex = 0; charIndex = 0;
-      if (typingTimeout) clearTimeout(typingTimeout);
-      subtitleElement.textContent = '';
-      type();
-    }
-    function type() {
-      if (charIndex < titles[titleIndex].length) {
-        subtitleElement.textContent += titles[titleIndex].charAt(charIndex);
-        charIndex++;
-        typingTimeout = setTimeout(type, 90);
-      } else {
-        typingTimeout = setTimeout(erase, 2000);
-      }
-    }
-    function erase() {
-      if (charIndex > 0) {
-        subtitleElement.textContent = titles[titleIndex].substring(0, charIndex - 1);
-        charIndex--;
-        typingTimeout = setTimeout(erase, 45);
-      } else {
-        titleIndex = (titleIndex + 1) % titles.length;
-        typingTimeout = setTimeout(type, 500);
-      }
-    }
-
-    // ============ Filtros de projeto ============
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const projects = document.querySelectorAll('.project');
-    filterButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterButtons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const filter = btn.getAttribute('data-filter');
-        projects.forEach(p => {
-          const tags = (p.getAttribute('data-tags') || '').toLowerCase();
-          const show = filter === 'all' || tags.split(',').includes(filter);
-          p.classList.toggle('hidden', !show);
-        });
-      });
-    });
-
-    // ============ Scroll reveal ============
-    const sections = document.querySelectorAll('.fade-in-section');
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('is-visible');
-      });
-    }, { threshold: 0.1 });
-    sections.forEach(section => observer.observe(section));
-
-    // ============ Inicializa idioma + typing ============
-    document.addEventListener('DOMContentLoaded', () => {
-      applyLang(currentLang());
-    });
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
